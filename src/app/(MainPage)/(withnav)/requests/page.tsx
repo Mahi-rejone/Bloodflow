@@ -6,7 +6,6 @@ import { useGetAllDonorsQuery } from "@/redux/feature/user/userApi";
 import { useNotifyDonorsMutation } from "@/redux/feature/notification/notificationApi";
 import { Card, Tag, Spin, Alert, Empty, Select, Input, Button, Modal, message } from "antd";
 import {
-  DropletsIcon,
   HospitalIcon,
   MapPinIcon,
   ClockIcon,
@@ -124,7 +123,7 @@ export default function PendingRequestsPage() {
       {error && (
         <Alert
           type="error"
-          message="Couldn't load blood requests"
+          title="Couldn't load blood requests"
           description="Please try refreshing the page."
           showIcon
         />
