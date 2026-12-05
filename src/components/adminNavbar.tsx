@@ -69,7 +69,7 @@ const AdminNavbar = () => {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/40 bg-white/70 backdrop-blur-xl shadow-sm">
+    <header className="sticky top-0 z-40 border-b border-white/40 bg-white/70   shadow-sm">
       <div className="flex h-16 items-center justify-between px-6">
         {/* Left */}
         <div className="flex items-center gap-4">
